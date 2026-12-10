@@ -13,11 +13,15 @@ ideationmax/
 │   ├── ideationmax.com.conf  # host nginx server block (HTTPS proxy)
 │   └── setup-host.sh         # one-time server setup + certificate
 └── site/
-    ├── index.html            # all page content
+    ├── index.html            # home page: about, PolyDial, case study cards, work with me, contact
+    ├── work/                 # case study pages (polydial, prompt-to-app, pharma-data-platform)
     ├── 404.html
     ├── robots.txt, sitemap.xml
     └── assets/
         ├── styles.css        # design tokens at the top (:root)
+        ├── case-study.css    # case study pages, "Work with me", contact list, placeholder (.ph) style
+        ├── media/            # self-hosted video
+        ├── *.pdf             # downloadable resumes
         ├── main.js           # mobile menu, active nav, PolyDial call panel
         ├── favicon.svg, og.png
         └── fonts/            # Schibsted Grotesk + Newsreader (SIL OFL)
